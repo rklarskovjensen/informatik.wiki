@@ -2,7 +2,7 @@ Welcome to the informatik wiki!
 
 This wiki is only just started and is used for teaching infromatics to danish high school pubils first of all.  
 
-[So this first link is to a page in danish where we want to introduce how to use a get and develope a wiki on github ](https://github.com/rklarskovjensen/informatik/wiki/wiki-p%C3%A5-github-%E2%80%90-Brug,-modificer-og-skab-i-og-med-en-wiki)
+[This first link is to a page in danish where we want to introduce how to use a get and develope a wiki on github ](https://github.com/rklarskovjensen/informatik/wiki/wiki-p%C3%A5-github-%E2%80%90-Brug,-modificer-og-skab-i-og-med-en-wiki)
 
 Here are some other links as tastebuts, but thay will be developed further:
 
