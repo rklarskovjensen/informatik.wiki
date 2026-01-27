@@ -1,4 +1,5 @@
-# lav en konto på github
+# Opret en konto på github
+Gå ind på github.com og vælg at oprette en konto.  Man burde kunne finde det sted på siden hvor man starte.  Prøv det :)
 Det kan være en udfordring at lave en konto, men det er indsatsen værd fordi ofrmidling og deling af viden bliver bedre.
 Den indledende fordring består i at der skal svares på en række, nogen gange, lidt svære spørgsmål i en slags quiz som skal afgøre at du ikke er en AI kunstig inteligens som er i gang med at hacke sig ind på guthub.com.
 
