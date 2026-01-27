@@ -30,3 +30,5 @@ Vejledningen i videoen kan måske være en fordel hvis den viser mere præcist h
 Den samme vejledning i teksten her lige nedenunder en gentagelse af linket fra før.  Bragt her igen fordi den også fortæller hvordan man gør ens egen wiki tilgænmgelig sådan at man kan hjælpes ad med at udvikle på sin wiki.  Gå igen efter det du skal bruge her :)
 
 [Vejledningstekst i hvordan man opretter en wiki i sit repository.](https://www.freecodecamp.org/news/what-is-github-wiki-and-how-do-you-use-it/)
+
+[Det her link kan måske også være godt at bruge](https://www.youtube.com/watch?v=SUu6cmcC-3A)
