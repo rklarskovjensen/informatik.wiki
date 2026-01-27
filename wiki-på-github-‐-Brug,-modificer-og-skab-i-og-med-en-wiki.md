@@ -14,7 +14,7 @@ Det er lidt forskelligt om en video eller en tekst er bedst til at vejlede med.
 
 [Her er en vejledning på video i hvordan man opretter et repository.](https://youtu.be/-RZ03WHqkaY?si=pc24CErf_BqK4igi)
 
-# Opret et wiki på github
+# Opret et wiki på github - en githubwiki
 Når du er kommet her til i denne vejledning så er det på tide at begynde at lavee n wiki.  Til det formål er der her to vejledninger på henholdsvis tekst og  video:
 
 Den vejledning i teksten her lige nedenunder fortæller måske lidt mere end du har brug for at oprette en wiki.  Gå efter det du skal bruge her :)
@@ -25,7 +25,7 @@ Vejledningen i videoen kan måske være en fordel hvis den viser mere præcist h
 
 [Her er en vejledning på video i hvordan man opretter en wiki i sit repository.]()
 
-# Gør en wiki redigerbar for andre
+# Gør en githubwiki redigerbar for andre
 
 Den samme vejledning i teksten her lige nedenunder en gentagelse af linket fra før.  Bragt her igen fordi den også fortæller hvordan man gør ens egen wiki tilgænmgelig sådan at man kan hjælpes ad med at udvikle på sin wiki.  Gå igen efter det du skal bruge her :)
 
