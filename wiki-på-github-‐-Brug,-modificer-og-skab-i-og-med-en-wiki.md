@@ -33,6 +33,10 @@ Tryk på settings lige til højre for 'insights' :)
 tryk så på collaborators
 <img width="753" height="132" alt="billede" src="https://github.com/user-attachments/assets/ed02e473-d74c-44c8-9918-4afe326c8242" />
 
+Tryk så på 'add people' som ses nederst til højre i billedet:
+<img width="1406" height="414" alt="billede" src="https://github.com/user-attachments/assets/7c746a55-af34-4405-bfa1-4ee56d8d177d" />
+
+Prøv så om dem du har inviteret kan redigere i din wiki :)
 
 Den samme vejledning i teksten her lige nedenunder en gentagelse af linket fra før.  Bragt her igen fordi den også fortæller hvordan man gør ens egen wiki tilgænmgelig sådan at man kan hjælpes ad med at udvikle på sin wiki.  Gå igen efter det du skal bruge her :)
 
