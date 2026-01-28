@@ -20,6 +20,7 @@ I de enkle, kortere reklamespil er der ofte et enkelt gameplay og da der kun er 
 
 I de længere/mere gennemarbejdede spil kan reklamen være mindre åbenlys og ligge i eks. i spillets handling og budskab... En variation af spillene er gratis, sponsorede baner til spil, der ellers skal købes - eks. [http://www.geekculture.dk/arkiv.php?reviewid=1256 Jyske Banks remake af Globetrotter]. Motivationsfaktoren for at bruge tid på spillet er oftest, at man spille en gratis, gennemarbejdet (bane af) spil.
 
+<img width="1468" height="173" alt="billede" src="https://github.com/user-attachments/assets/935d39a5-7ffe-49fa-aea2-35c61d01ba91" />
 
 
 
