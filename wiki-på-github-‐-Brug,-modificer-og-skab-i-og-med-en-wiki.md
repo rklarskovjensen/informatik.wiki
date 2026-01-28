@@ -27,7 +27,7 @@ Vejledningen i videoen kan måske være en fordel hvis den viser mere præcist h
 
 # Gør en githubwiki redigerbar for andre
 
-Tryk på settings 
+Tryk på settings lige til højre for 'insights' :)
 <img width="1833" height="102" alt="billede" src="https://github.com/user-attachments/assets/b8301742-19ae-45b3-b207-4d0e90823ed1" />
 
 
