@@ -27,6 +27,11 @@ Vejledningen i videoen kan måske være en fordel hvis den viser mere præcist h
 
 # Gør en githubwiki redigerbar for andre
 
+Tryk på settings 
+<img width="1833" height="102" alt="billede" src="https://github.com/user-attachments/assets/b8301742-19ae-45b3-b207-4d0e90823ed1" />
+
+
+
 Den samme vejledning i teksten her lige nedenunder en gentagelse af linket fra før.  Bragt her igen fordi den også fortæller hvordan man gør ens egen wiki tilgænmgelig sådan at man kan hjælpes ad med at udvikle på sin wiki.  Gå igen efter det du skal bruge her :)
 
 [Vejledningstekst i hvordan man opretter en wiki i sit repository.](https://www.freecodecamp.org/news/what-is-github-wiki-and-how-do-you-use-it/)
