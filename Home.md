@@ -1,4 +1,4 @@
-Welcome to the informatik wiki!
+Welcome to this first draft of an informatik wiki!
 
 This wiki is only just started and is used for teaching infromatics to danish high school pubils first of all.  
 
