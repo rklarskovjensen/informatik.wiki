@@ -1,0 +1,23 @@
+# Readmefilen skal have indeholdet
+
+Læg din tekst ind i readmefilen som oprettes.
+
+# Aktiver hjemmeside delen
+Sådan her skal det se ud til sidst:
+<img width="1842" height="663" alt="billede" src="https://github.com/user-attachments/assets/f6d36d44-0541-44b6-90ff-cafbc6280f9d" />
+
+start med at gå ind på settings til højre:
+<img width="882" height="119" alt="billede" src="https://github.com/user-attachments/assets/fb6ed00a-32ae-4bc2-aa23-1c80937309a1" />
+ 
+Gå så herned og ændre fra none til master:
+<img width="859" height="132" alt="billede" src="https://github.com/user-attachments/assets/012650cd-6ad7-488a-93c4-4be088d0658d" />
+
+Vent et par minutter så kommer linket frem til der hvor indholdet fra readme filen vises som en hjemmeside:
+<img width="1193" height="109" alt="billede" src="https://github.com/user-attachments/assets/3b852772-342d-4a02-a578-bef8799f9c1f" />
+
+tryk på linket som du ser i billedet ovenfor, men med dit brugernavn i stedet.
+Siden som jeg har lavbet ser sådan her ud:
+<img width="1915" height="1124" alt="billede" src="https://github.com/user-attachments/assets/74f97228-7198-43f0-8c7e-ee81fb00e4cf" />
+
+
+I det her tilfælde har jeg kopieret det såkaldte markdown teskst fra wikien over i readme filen så wiki indholdet ses uden noget andet github agtigt.
