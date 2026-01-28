@@ -30,6 +30,8 @@ Vejledningen i videoen kan måske være en fordel hvis den viser mere præcist h
 Tryk på settings lige til højre for 'insights' :)
 <img width="1833" height="102" alt="billede" src="https://github.com/user-attachments/assets/b8301742-19ae-45b3-b207-4d0e90823ed1" />
 
+tryk så på collaborators
+<img width="753" height="132" alt="billede" src="https://github.com/user-attachments/assets/ed02e473-d74c-44c8-9918-4afe326c8242" />
 
 
 Den samme vejledning i teksten her lige nedenunder en gentagelse af linket fra før.  Bragt her igen fordi den også fortæller hvordan man gør ens egen wiki tilgænmgelig sådan at man kan hjælpes ad med at udvikle på sin wiki.  Gå igen efter det du skal bruge her :)
