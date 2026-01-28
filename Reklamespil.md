@@ -22,7 +22,6 @@ I de længere/mere gennemarbejdede spil kan reklamen være mindre åbenlys og li
 
 <img width="1468" height="173" alt="billede" src="https://github.com/user-attachments/assets/935d39a5-7ffe-49fa-aea2-35c61d01ba91" />
 
-~~~~
 
 I actionspil skal man have hurtige reflekser for at skyde, undgå skud, fange ting osv. for at gennemføre spillet. Eksempler på spil er Pacman, Snake, Skydespil m.m. Spillene kan være ganske enkle og gøres meget korte og måske derfor er langt de fleste reklamespil også actionspil.
 
@@ -38,7 +37,6 @@ Man kan diskutere om en række processpil snarere er leg end spil, da der ikke e
 ++ Ét spil - flere genrer
 
 Oftest ligger spil dog ikke inden for én genre, men trækker på elementer fra flere. Det kan illustreres ved at sætte genrerne overfor hinanden i et diagram og placere spillene tættest på den/de genre(r) de trækker mest på. Trækker et spil på flere genre ligger det imellem disse:
-
 
 
 
