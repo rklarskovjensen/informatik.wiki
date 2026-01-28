@@ -13,3 +13,4 @@ Here are some other links as tastebuts, but thay will be developed further:
 [app lab](https://studio.code.org/courses/csp-2022/units/4/lessons/2/levels/2)
 
 [Spil leg og samarbejde — programmerings-forløb med MakeyMakey.](https://github.com/mpsteenstrup/spilLegSamarbejde#idegenerering-og-innovation)
+![MakeyMakey](https://github.com/user-attachments/assets/bfae6361-106b-494e-b265-ca37152dfbeb)
