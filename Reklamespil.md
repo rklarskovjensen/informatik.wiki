@@ -22,6 +22,22 @@ I de længere/mere gennemarbejdede spil kan reklamen være mindre åbenlys og li
 
 <img width="1468" height="173" alt="billede" src="https://github.com/user-attachments/assets/935d39a5-7ffe-49fa-aea2-35c61d01ba91" />
 
+~~~~
+
+I actionspil skal man have hurtige reflekser for at skyde, undgå skud, fange ting osv. for at gennemføre spillet. Eksempler på spil er Pacman, Snake, Skydespil m.m. Spillene kan være ganske enkle og gøres meget korte og måske derfor er langt de fleste reklamespil også actionspil.
+
+Adventurespil udfordrer logikken og går ud på at løse gåder og gennemskue træk og konsekvenser. Adventure fra 1976 er det første spil, mens Myst var med til at gøre genren populær. Der er en eksempler på reklamespil inden for genren, men typisk er det en enkelt (type af) gåde der skal løses. 
+
+I strategispil er det evnen til at analysere, samle og organisere ukendte og kendte faktorer der tæller. Her er Sim-City det klassiske eksempel sammen med Civilization & Dune. - Da genren går ud på at opbygge ressourcer er spillene er oftest meget tidskrævende og der er kun få eksempler på reklamespil inden for genren.
+
+Man kan diskutere om en række processpil snarere er leg end spil, da der ikke er noget klart slutmål. Her står selve oplevelsen i centrum og "spillene" er meget forskellige fra flysimulatorer til dukkehusspil som Sims. 
+
+> +++ Afgrænsning af genre
+> Afgør hvilken genre 4 af [[[Reklamespil-eksempler|eksemplerne med billeder]]] tilhører og begrund det. Diskutér om nogle af spillene trækker på flere genrer samt hvorfor de gør det.
+
+++ Ét spil - flere genrer
+
+Oftest ligger spil dog ikke inden for én genre, men trækker på elementer fra flere. Det kan illustreres ved at sætte genrerne overfor hinanden i et diagram og placere spillene tættest på den/de genre(r) de trækker mest på. Trækker et spil på flere genre ligger det imellem disse:
 
 
 
