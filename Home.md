@@ -1,5 +1,7 @@
 Welcome to this first draft of an informatik wiki!
 
+[If you want to view this page without all the github options go use this link: text](https://rklarskovjensen.github.io/informatik/)
+
 This wiki is only just started and is used for teaching informatics to danish high school pubils first of all.  
 
 [This first link is to a page in danish where we want to introduce how to use a get and develope a wiki on github ](https://github.com/rklarskovjensen/informatik/wiki/wiki-p%C3%A5-github-%E2%80%90-Brug,-modificer-og-skab-i-og-med-en-wiki)
