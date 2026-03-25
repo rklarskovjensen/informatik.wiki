@@ -23,7 +23,7 @@ Den vejledning i teksten her lige nedenunder fortæller måske lidt mere end du 
 
 Vejledningen i videoen kan måske være en fordel hvis den viser mere præcist hvor på siden man skal klikke med sin mus. 
 
-[Her er en vejledning på video i hvordan man opretter en wiki i sit repository.]()
+[Her er en vejledning på video i hvordan man opretter en wiki i sit repository.](https://www.youtube.com/watch?v=4B0XNThjO0E)
 
 # Gør en githubwiki redigerbar for andre
 
