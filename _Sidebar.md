@@ -1,0 +1,1 @@
+*[En ligningsløser](https://informationsteknologi.wikidot.com/ligningsloseren-logiklaget)
