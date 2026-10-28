@@ -3,19 +3,21 @@ https://rklarskovjensen.github.io/informatik/
 
 [tryk her for at se siden](https://rklarskovjensen.github.io/informatik/)
 
+Når du har gennemført vejledningen her så skal det så ud sådan her.  Man kan også have 'main' i stedet for master.  Læg mærke til at der er et link med .io til sidst.  Det er linket som kan bruges.
+Sådan her skal det se ud til sidst:
+<img width="1842" height="663" alt="billede" src="https://github.com/user-attachments/assets/f6d36d44-0541-44b6-90ff-cafbc6280f9d" />
+
 
 # Readmefilen skal have indeholdet
 
 Læg din tekst ind i readmefilen som oprettes.
 
 # Aktiver hjemmeside delen
-Sådan her skal det se ud til sidst:
-<img width="1842" height="663" alt="billede" src="https://github.com/user-attachments/assets/f6d36d44-0541-44b6-90ff-cafbc6280f9d" />
 
 start med at gå ind på settings til højre:
 <img width="882" height="119" alt="billede" src="https://github.com/user-attachments/assets/fb6ed00a-32ae-4bc2-aa23-1c80937309a1" />
  
-Gå så herned og ændre fra none til master:
+Gå så ned og tryk på 'pages' og herned og ændre fra none til master, eller i nogen tilfælde til main:
 <img width="859" height="132" alt="billede" src="https://github.com/user-attachments/assets/012650cd-6ad7-488a-93c4-4be088d0658d" />
 
 Vent et par minutter så kommer linket frem til der hvor indholdet fra readme filen vises som en hjemmeside:
