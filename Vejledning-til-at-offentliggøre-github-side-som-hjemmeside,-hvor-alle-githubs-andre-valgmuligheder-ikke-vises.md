@@ -17,7 +17,9 @@ Læg din tekst ind i readmefilen som oprettes.
 start med at gå ind på settings til højre:
 <img width="882" height="119" alt="billede" src="https://github.com/user-attachments/assets/fb6ed00a-32ae-4bc2-aa23-1c80937309a1" />
  
-Gå så ned og tryk på 'pages' 
+Gå så ned og tryk på 'pages' :
+
+
 <img width="421" height="817" alt="billede" src="https://github.com/user-attachments/assets/af632d2b-4245-4ace-9231-8c2d0d1c74fb" />
 
 
