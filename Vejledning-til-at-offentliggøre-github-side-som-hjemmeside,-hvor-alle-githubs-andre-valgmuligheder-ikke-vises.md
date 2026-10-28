@@ -1,4 +1,4 @@
-# Her kan du lige se siden først iva det her link:
+# Her kan du lige se siden først via det her link:
 https://rklarskovjensen.github.io/informatik/
 
 [tryk her for at se siden](https://rklarskovjensen.github.io/informatik/)
