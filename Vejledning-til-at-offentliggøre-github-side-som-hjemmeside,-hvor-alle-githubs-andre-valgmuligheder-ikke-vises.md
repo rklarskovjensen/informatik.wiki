@@ -31,7 +31,7 @@ Vent et par minutter så kommer linket frem til der hvor indholdet fra readme fi
 <img width="1193" height="109" alt="billede" src="https://github.com/user-attachments/assets/3b852772-342d-4a02-a578-bef8799f9c1f" />
 
 tryk på linket som du ser i billedet ovenfor, men med dit brugernavn i stedet.
-Siden som jeg har lavbet ser sådan her ud:
+Siden som jeg i sin tid lavede så sådan her ud, nu uden alle github tingene:
 <img width="1915" height="1124" alt="billede" src="https://github.com/user-attachments/assets/74f97228-7198-43f0-8c7e-ee81fb00e4cf" />
 
 
